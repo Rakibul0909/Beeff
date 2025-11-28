@@ -33,11 +33,11 @@ cd beef
 ```
 ### 3️⃣ Make the script executable
 ```bash
-chmod +x install.sh
+chmod +x setup.sh
 ```
 ### 4️⃣ Run the installer
 ```bash
-./install.sh
+./setup.sh
 ```
 
 ---
